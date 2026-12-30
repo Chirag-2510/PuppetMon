@@ -1,0 +1,13 @@
+January contribution plan for sumitjp07
+
+What has already been implemented
+
+PuppetMon already has a working project structure with a React and Vite frontend, a Node and Socket.io backend, shared types, and Game Boy emulator work in Rust and WebAssembly. Merged work includes the backend setup, lobby page, voting system, chat system, controller input handling, landing and game pages, and emulator CPU, memory, and PPU work. The repository also has Game Boy documentation and a WebAssembly development guide.
+
+What is proposed or yet to be implemented
+
+The main open backend work is stronger game session management, real-time WebSocket events, crowd voting logic, a controller takeover queue, chat moderation, and database persistence. These items are proposed in the open backend issue and should not be treated as finished until they are merged.
+
+What I intend to contribute in January
+
+I want to start with small, reviewable frontend and documentation improvements, then help test room, chat, and voting flows as the backend grows. I will keep each pull request focused, explain what changed, and add testing notes so maintainers can review the work quickly.

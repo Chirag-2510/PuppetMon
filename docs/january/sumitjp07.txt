@@ -2,12 +2,12 @@ January contribution plan for sumitjp07
 
 What has already been implemented
 
-PuppetMon already has a working project structure with a React and Vite frontend, a Node and Socket.io backend, shared types, and Game Boy emulator work in Rust and WebAssembly. Merged work includes the backend setup, lobby page, voting system, chat system, controller input handling, landing and game pages, and emulator CPU, memory, and PPU work. The repository also has Game Boy documentation and a WebAssembly development guide.
+PuppetMon has a React and Vite frontend (apps/web), a Fastify + Redis + WebSocket server (apps/server), YAML effect packs (packages/effects), and SameBoy v1.0.5 compiled to WebAssembly with Emscripten (packages/sameboy and packages/sameboy-wasm). Merged frontend work covers ROM loading, keyboard controls, IndexedDB battery/save-state persistence, YAML effect pack loading with SHA-256 ROM matching, and frame-boundary effect scheduling.
 
 What is proposed or yet to be implemented
 
-The main open backend work is stronger game session management, real-time WebSocket events, crowd voting logic, a controller takeover queue, chat moderation, and database persistence. These items are proposed in the open backend issue and should not be treated as finished until they are merged.
+Open issue #185 proposes chat:send, poll:create, poll:vote, and allowlisted action:request events with room-membership validation and atomic Redis rate limits and cooldowns. Frontend lobby, chat, and crowd-voting UI flows are not merged yet.
 
 What I intend to contribute in January
 
-I want to start with small, reviewable frontend and documentation improvements, then help test room, chat, and voting flows as the backend grows. I will keep each pull request focused, explain what changed, and add testing notes so maintainers can review the work quickly.
+Start with small frontend tests, documentation updates, and UI helpers around ROM/effect pack handling, then help test and connect room, chat, and voting flows once backend #185 lands.
